@@ -39,7 +39,7 @@ Sur certains ordinateurs, Windows bloque les applications non signées sans prop
 Chaque version contient un fichier `.exe.sha256`, avec l'empreinte de l'installeur. Dans PowerShell, depuis le dossier du téléchargement :
 
 ```powershell
-Get-FileHash .\ChordEditor-Installation-0.1.0.exe -Algorithm SHA256
+Get-FileHash .\ChordEditor-Installation-1.0.0.exe -Algorithm SHA256
 ```
 
 Les deux empreintes doivent être identiques, sans tenir compte des majuscules. Sinon, n'ouvrez pas le fichier et téléchargez-le à nouveau.
@@ -85,7 +85,7 @@ On some computers, Windows blocks unsigned applications without offering to cont
 Each version has a `.exe.sha256` file, with the hash of the installer. In PowerShell, from the download folder:
 
 ```powershell
-Get-FileHash .\ChordEditor-Installation-0.1.0.exe -Algorithm SHA256
+Get-FileHash .\ChordEditor-Installation-1.0.0.exe -Algorithm SHA256
 ```
 
 The two hashes must be the same, ignoring upper and lower case. If not, do not open the file, and download it again.
